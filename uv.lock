@@ -648,7 +648,7 @@ wheels = [
 
 [[package]]
 name = "langchain-core"
-version = "1.8.4"
+version = "1.8.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "certifi" },
@@ -663,9 +663,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "uuid-utils" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/75/ba/281e953ec491deda5c9ef8633b47647c41836c6b6fe1395e9d99567dbb44/langchain_core-1.8.4.tar.gz", hash = "sha256:af8976d6df0b3338dc7c830ebf1c505c0fc05a0e3eb564f4901ed7546a418ab6", size = 1025230, upload-time = "2026-11-19T22:35:43.367Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8d/6c/467e7f073aa29d8b9338f699545b8618ec6fd221ec838711dea902455246/langchain_core-1.8.5.tar.gz", hash = "sha256:f0391367c1058ccec34dc248238415d8fccfa42db1727b937357888ff1da75cb", size = 1026333, upload-time = "2026-11-25T21:52:26.149Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/16/6d/35b048329e70492ca0d7561431627ac3b7da1a2dedc99870ca188902529c/langchain_core-1.8.4-py3-none-any.whl", hash = "sha256:5755dee8f8b0c709cd22436dea3689c74a3f6e9dc4251590797dcd66bcd1ef67", size = 591065, upload-time = "2026-11-19T22:35:41.819Z" },
+    { url = "https://files.pythonhosted.org/packages/b5/db/d7dcfa7e409ed07d347924d2a666e3daedef9acff9a438a2350a1aa8c3b6/langchain_core-1.8.5-py3-none-any.whl", hash = "sha256:4eb6ee72e5ef130ab0aef0d7dc3ea0f1ab8f974339c271c4c8a8b92f148fcfac", size = 591373, upload-time = "2026-11-25T21:52:24.346Z" },
 ]
 
 [[package]]
@@ -1006,15 +1006,15 @@ wheels = [
 
 [[package]]
 name = "pdf-inspector"
-version = "1.26.1"
+version = "1.27.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/69/da/ec2922d1fcd170d73dc498190155e91aadb767ba5c2361794e5cf1546fea/pdf_inspector-1.26.1.tar.gz", hash = "sha256:c828e60a30e9302202359124918ba4af64c3f7af63afcd0f84d48732527229a1", size = 2125264, upload-time = "2026-11-16T23:53:48.803Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3d/af/5bb3fa8153943202f0cfe1c7657b7bb614764b51c51d130d6190f9d2fdc1/pdf_inspector-1.27.1.tar.gz", hash = "sha256:a029ef37919c3457b05859a09028668c5556227eef8dec9d03daec57bce8b424", size = 2143772, upload-time = "2026-11-24T18:01:51.14Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f8/d8/40123aa6a20bf52e15cb530470bea7a29408860280b71942ccbe1e0e0bc6/pdf_inspector-1.26.1-cp38-abi3-macosx_10_12_x86_64.whl", hash = "sha256:a55bf8e7dbaa17e46de9907a828f7bd908d348e198be8346364667de8471bc0a", size = 6379989, upload-time = "2026-11-16T23:53:37.836Z" },
-    { url = "https://files.pythonhosted.org/packages/dc/c7/19b776fc2f4c07cc2cd06f43529535197d8dcf7d96fb7b0bd1a48722db22/pdf_inspector-1.26.1-cp38-abi3-macosx_11_0_arm64.whl", hash = "sha256:958f8409147372c2bd61048d87bd47d3da3a3650652a891ccf71f8c5fa70c372", size = 6083655, upload-time = "2026-11-16T23:53:40.36Z" },
-    { url = "https://files.pythonhosted.org/packages/c4/d4/32393cbf2a46dab0accfe5f2675bffd449d89eb2c7bcec439336f25588da/pdf_inspector-1.26.1-cp38-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:fe186f6c577ff8659d065b3241fd69390d75a390944fa1018cb8cdcd3a9905d0", size = 6659756, upload-time = "2026-11-16T23:53:42.115Z" },
-    { url = "https://files.pythonhosted.org/packages/c4/cc/3cc6a041ec367089d9ed1d9fb11ab8b9e5704c308cbb70a330e4c184545e/pdf_inspector-1.26.1-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:249df6ec677cacf2650c715439404f26c55715acf4e243b02d78699edd0dd96b", size = 6920197, upload-time = "2026-11-16T23:53:43.856Z" },
-    { url = "https://files.pythonhosted.org/packages/4d/e0/8f73c1a763ee72ee0d504540fe16611840dfcc5fab0e7496f74291a0c798/pdf_inspector-1.26.1-cp38-abi3-win_amd64.whl", hash = "sha256:41b37d698e23028b10364fa8a84be3d37c3d88f1d312b1d6062cf23f5278192f", size = 6209119, upload-time = "2026-11-16T23:53:46.586Z" },
+    { url = "https://files.pythonhosted.org/packages/e6/2c/9a2a4922ceb040454b8ff3564814f73c3c67bc775c5af3e16b1b22c80659/pdf_inspector-1.27.1-cp38-abi3-macosx_10_12_x86_64.whl", hash = "sha256:2c48fc4037c842db2fd17044591b9af48602e0654beedda234cfd05704f6d9e2", size = 6374546, upload-time = "2026-11-24T18:01:42.487Z" },
+    { url = "https://files.pythonhosted.org/packages/fa/db/43ca6f769e9169597eb36bc4b017ac3d76ab9130c50391c72c9de5020de0/pdf_inspector-1.27.1-cp38-abi3-macosx_11_0_arm64.whl", hash = "sha256:d8bbfad9db6ce69968cec9569d3d9a233da61cafe4abafe9a493c6e34f471840", size = 6081013, upload-time = "2026-11-24T18:01:44.356Z" },
+    { url = "https://files.pythonhosted.org/packages/15/be/9468dd86d5edb7ce5addc6ce1e38262bde4861d07e228de844c0b1fdd70c/pdf_inspector-1.27.1-cp38-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:c61c9ee3862507e9c166fbf538ae5cef14e7be42b715ace01c780a9fee403365", size = 6662398, upload-time = "2026-11-24T18:01:45.779Z" },
+    { url = "https://files.pythonhosted.org/packages/70/4a/db09555521b12c50e29931ae89153e698c3a5d3c883a815f8ea0584e3e40/pdf_inspector-1.27.1-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:85096c1215d53d3a0eadf84dbb8e062d903585577d0b6d67d21e00b357ddad00", size = 6925203, upload-time = "2026-11-24T18:01:47.32Z" },
+    { url = "https://files.pythonhosted.org/packages/81/d5/605448e6698621da4ced051a51165c099e5a97b9fb090ba38a7b1442abd8/pdf_inspector-1.27.1-cp38-abi3-win_amd64.whl", hash = "sha256:c897b9aa4ecce913b532b0a7de100f381f70e7a48b149c074a7c15a0ee53af76", size = 6208798, upload-time = "2026-11-24T18:01:49.725Z" },
 ]
 
 [[package]]
